@@ -1,0 +1,17 @@
+[
+  {
+    "arguments": [
+      "/usr/bin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Iinc",
+      "-c",
+      "-o",
+      "obj/main.o",
+      "src/main.c"
+    ],
+    "directory": "/Users/simonchapman/Coding/advent_of_code_2026",
+    "file": "/Users/simonchapman/Coding/advent_of_code_2026/src/main.c",
+    "output": "/Users/simonchapman/Coding/advent_of_code_2026/obj/main.o"
+  }
+]
