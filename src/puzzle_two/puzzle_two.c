@@ -28,10 +28,8 @@ int puzzle_two() {
   kv_put(puzzle_two_part_two_table, "v", "0");
 
   int part_one_steps = 4;
-  int part_two_steps = 6;
 
   int c;
-  int count = 0;
   while ((c = fgetc(file)) != EOF) {
 
     printf("Current Char: %c ", c);
