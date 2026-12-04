@@ -4,5 +4,7 @@
 int puzzle_one();
 int puzzle_two();
 int puzzle_three();
+int puzzle_four();
+int puzzle_four_part_two();
 
 #endif // !PUZZLES_H
