@@ -7,5 +7,6 @@ int main() {
   // puzzle_four();
   // puzzle_four_part_two();
   // puzzle_five();
-  puzzle_five_part_two();
+  // puzzle_five_part_two();
+  puzzle_six();
 }

@@ -8,5 +8,6 @@ int puzzle_four();
 int puzzle_four_part_two();
 int puzzle_five();
 int puzzle_five_part_two();
+int puzzle_six();
 
-#endif // !PUZZLES_H
+#endif
